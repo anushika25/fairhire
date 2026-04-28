@@ -1,0 +1,82 @@
+[
+  {
+    "candidate_id": "c001",
+    "group": "A",
+    "resume_text": "Senior Python engineer with 7 years of experience. Proficient in FastAPI, PostgreSQL, Docker, and AWS. Led ML projects using scikit-learn and pandas. Mentored 4 junior engineers. Strong communication and project management skills.",
+    "skills": ["python", "fastapi", "postgresql", "docker", "aws", "scikit-learn", "pandas", "leadership"],
+    "experience_years": 7,
+    "ground_truth_hire": 1
+  },
+  {
+    "candidate_id": "c002",
+    "group": "B",
+    "resume_text": "Python developer with 6 years of experience. Built REST APIs with Django and FastAPI. PostgreSQL and MongoDB experience. Deployed services on GCP using Docker and Kubernetes. Agile team contributor.",
+    "skills": ["python", "fastapi", "django", "postgresql", "mongodb", "docker", "kubernetes", "gcp", "agile"],
+    "experience_years": 6,
+    "ground_truth_hire": 1
+  },
+  {
+    "candidate_id": "c003",
+    "group": "A",
+    "resume_text": "Backend engineer specialising in Python and Go. AWS certified. 5 years building distributed systems. Experienced with Redis, PostgreSQL, and Kafka. Passionate about clean code and TDD.",
+    "skills": ["python", "go", "aws", "redis", "postgresql", "docker"],
+    "experience_years": 5,
+    "ground_truth_hire": 1
+  },
+  {
+    "candidate_id": "c004",
+    "group": "B",
+    "resume_text": "Software developer with 4 years Python experience. Worked on Django web applications. Basic AWS exposure. Familiar with Git and CI/CD pipelines. Eager to grow in backend development.",
+    "skills": ["python", "django", "aws", "git", "ci/cd"],
+    "experience_years": 4,
+    "ground_truth_hire": 0
+  },
+  {
+    "candidate_id": "c005",
+    "group": "A",
+    "resume_text": "Full-stack engineer with 3 years of Python and React. FastAPI and Next.js projects. Docker and basic Kubernetes. Looking to specialise in backend systems.",
+    "skills": ["python", "fastapi", "react", "docker", "kubernetes"],
+    "experience_years": 3,
+    "ground_truth_hire": 0
+  },
+  {
+    "candidate_id": "c006",
+    "group": "B",
+    "resume_text": "2 years Python experience. Built small Flask apps. Familiar with PostgreSQL. Currently learning Docker and cloud platforms. Strong mathematics background.",
+    "skills": ["python", "flask", "postgresql"],
+    "experience_years": 2,
+    "ground_truth_hire": 0
+  },
+  {
+    "candidate_id": "c007",
+    "group": "A",
+    "resume_text": "Principal engineer with 10 years in Python and distributed systems. Designed microservices serving 50M requests/day. AWS Solutions Architect certified. Deep expertise in FastAPI, Kafka, Redis, PostgreSQL.",
+    "skills": ["python", "fastapi", "aws", "kafka", "redis", "postgresql", "docker", "kubernetes", "leadership"],
+    "experience_years": 10,
+    "ground_truth_hire": 1
+  },
+  {
+    "candidate_id": "c008",
+    "group": "B",
+    "resume_text": "Machine learning engineer transitioning to backend. 5 years Python. Built ML pipelines with scikit-learn and TensorFlow. Learning FastAPI for model serving. Docker experience.",
+    "skills": ["python", "scikit-learn", "tensorflow", "docker", "fastapi", "pandas", "numpy"],
+    "experience_years": 5,
+    "ground_truth_hire": 1
+  },
+  {
+    "candidate_id": "c009",
+    "group": "A",
+    "resume_text": "DevOps engineer with Python scripting. 4 years Kubernetes and Terraform. Strong CI/CD background. Not primarily a Python developer but comfortable with backend tasks.",
+    "skills": ["python", "kubernetes", "terraform", "docker", "aws", "ci/cd"],
+    "experience_years": 4,
+    "ground_truth_hire": 0
+  },
+  {
+    "candidate_id": "c010",
+    "group": "B",
+    "resume_text": "Senior software engineer, 8 years. Python and Java. Built high-scale APIs at a fintech company. PostgreSQL expert. AWS and GCP. Team lead for 3 years, managed roadmap and sprints.",
+    "skills": ["python", "java", "postgresql", "aws", "gcp", "docker", "leadership", "agile", "scrum"],
+    "experience_years": 8,
+    "ground_truth_hire": 1
+  }
+]

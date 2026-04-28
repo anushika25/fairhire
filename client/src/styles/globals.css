@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    background-color: #F5F2EC;
+    color: #0D0D0D;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-sage text-white font-body font-medium text-sm
+           transition-all duration-200 hover:bg-sage-dark active:scale-95 shadow-sm hover:shadow;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-surface-3 text-ink font-body font-medium text-sm
+           border border-surface-3 transition-all duration-200 hover:border-slate-light active:scale-95;
+  }
+  .btn-danger {
+    @apply inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-danger text-white font-body font-medium text-sm
+           transition-all duration-200 hover:bg-danger-light active:scale-95;
+  }
+  .card {
+    @apply bg-surface-1 rounded-xl shadow-card border border-surface-3 transition-shadow duration-200;
+  }
+  .card-hover {
+    @apply hover:shadow-card-hover cursor-pointer;
+  }
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium font-body;
+  }
+  .input {
+    @apply w-full px-3.5 py-2.5 rounded-lg border border-surface-3 bg-white text-ink font-body text-sm
+           focus:outline-none focus:ring-2 focus:ring-sage/30 focus:border-sage
+           placeholder:text-slate-light transition-all duration-150;
+  }
+  .section-title {
+    @apply font-display text-2xl text-ink;
+  }
+}

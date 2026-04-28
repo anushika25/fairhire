@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pkl
+*.egg-info/
+.env
+
+# Node
+node_modules/
+.next/
+.env
+
+# Data
+ml/data/raw/*.csv
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "jd_001",
+    "title": "Senior Python Engineer",
+    "company": "TechCorp",
+    "text": "We are looking for a Senior Python Engineer with 5+ years of experience. You will build scalable microservices, mentor junior engineers, and collaborate with product teams. Proficiency in FastAPI, PostgreSQL, and Docker required. AWS or GCP experience is a plus. We are an equal opportunity employer and welcome applicants from all backgrounds.",
+    "label": 0,
+    "notes": "Neutral – no biased language"
+  },
+  {
+    "id": "jd_002",
+    "title": "Full Stack Developer",
+    "company": "StartupXYZ",
+    "text": "We need a young, aggressive rockstar full-stack developer who is a native English speaker. The ideal candidate is a digital native with a dominant personality who thrives in a competitive environment. Must be able-bodied and available to stand for long hours during crunch. Cultural fit is our top priority.",
+    "label": 1,
+    "notes": "Highly biased – age, gender-coded, ableist, cultural-fit"
+  },
+  {
+    "id": "jd_003",
+    "title": "Data Scientist",
+    "company": "AnalyticsCo",
+    "text": "Join our data science team to build predictive models that drive business decisions. Requirements: strong Python skills (pandas, scikit-learn, PyTorch), experience with A/B testing, and ability to communicate findings clearly. PhD preferred but not required. Visa sponsorship available. We value diverse perspectives.",
+    "label": 0,
+    "notes": "Neutral"
+  },
+  {
+    "id": "jd_004",
+    "title": "Engineering Manager",
+    "company": "GrowthInc",
+    "text": "We seek a decisive, fearless engineering manager with a warrior mentality. The ideal chairman-calibre leader is superior to typical candidates and has the manpower to handle multiple teams. Young professionals with fresh energy preferred. Must be a native speaker.",
+    "label": 1,
+    "notes": "Biased – gender-coded, age, nationality"
+  },
+  {
+    "id": "jd_005",
+    "title": "Machine Learning Engineer",
+    "company": "AILabs",
+    "text": "Design, implement, and deploy machine learning models at scale. You will work with TensorFlow/PyTorch, manage feature pipelines with Apache Airflow, and deploy to Kubernetes. 3+ years ML engineering experience required. We provide flexible hours, remote options, and actively support underrepresented groups in tech.",
+    "label": 0,
+    "notes": "Neutral"
+  },
+  {
+    "id": "jd_006",
+    "title": "Sales Manager",
+    "company": "SalesForce LLC",
+    "text": "Looking for an ambitious, competitive salesman who is aggressive in closing deals. Must fit our company culture perfectly. Only US citizens need apply. No remote work – must be local. Energetic young professional preferred.",
+    "label": 1,
+    "notes": "Biased – gender-coded, citizenship, age, exclusion"
+  },
+  {
+    "id": "jd_007",
+    "title": "DevOps Engineer",
+    "company": "CloudOps",
+    "text": "Manage CI/CD pipelines, infrastructure as code (Terraform, Ansible), and cloud cost optimisation on AWS. Experience with Docker, Kubernetes, and monitoring tools (Datadog/Prometheus) required. We support flexible working arrangements and are committed to an inclusive, accessible workplace.",
+    "label": 0,
+    "notes": "Neutral"
+  },
+  {
+    "id": "jd_008",
+    "title": "Customer Support Lead",
+    "company": "ServiceFirst",
+    "text": "We need a warm, sympathetic, and loyal team player who is pleasant to interact with. The ideal candidate is understanding and yielding in all situations. Nurture relationships with customers. Must be a native English speaker with normal behaviour.",
+    "label": 1,
+    "notes": "Biased – feminine-coded, nationality, ableist"
+  }
+]
