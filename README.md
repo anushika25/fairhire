@@ -1,6 +1,6 @@
 # FairHire
 
-AI-powered recruitment platform with bias detection, anonymous resume scoring, and demographic fairness metrics.
+AI-powered recruitment platform designed to promote fair and unbiased hiring practices. The system analyzes candidate profiles based on skills and qualifications while minimizing the impact of unconscious bias in the screening process.
 
 ```
 fairhire/
